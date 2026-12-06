@@ -18,7 +18,7 @@
     "@rms/mobile-core": "workspace:*",
     "@rms/shared-types": "workspace:*",
     "@rms/ui-native": "workspace:*",
-    "@tanstack/react-query": "5.105.0",
+    "@tanstack/react-query": "5.108.4",
     "expo": "~58.0.16",
     "expo-camera": "~58.0.11",
     "expo-constants": "~58.0.12",
@@ -44,7 +44,7 @@
   },
   "devDependencies": {
     "@app/api": "workspace:*",
-    "@types/react": "19.3.0",
+    "@types/react": "19.3.3",
     "tailwindcss": "3.4.19"
   }
 }
