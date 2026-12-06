@@ -49,14 +49,14 @@
     "@rms/shared-types": "workspace:*",
     "@sinclair/typebox": "0.34.52",
     "drizzle-orm": "0.45.4",
-    "elysia": "1.4.30",
+    "elysia": "1.4.32",
     "exceljs": "4.4.0",
-    "libphonenumber-js": "1.13.15"
+    "libphonenumber-js": "1.13.17"
   },
   "devDependencies": {
     "@core/testing": "workspace:*",
     "@rms/test-support": "workspace:*",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.4.5",
     "drizzle-kit": "0.31.11"
   }
 }
