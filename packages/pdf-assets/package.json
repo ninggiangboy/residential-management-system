@@ -20,7 +20,7 @@
     "test": "bun test src"
   },
   "dependencies": {
-    "@react-pdf/renderer": "4.9.0",
+    "@react-pdf/renderer": "4.9.2",
     "@rms/design-tokens": "workspace:*",
     "react": "19.3.1"
   }
